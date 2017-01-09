@@ -1,7 +1,8 @@
+(Some of these might already be done - if so add a **Done** to that line)
 
 - Ability to CRUD (via kubectl) Brokers, ServiceClasses, Instances and Bindings
-    - Register our types with API server/registry - Morgan
-    - Code-gen all appropriate files - Jeff
+    - Register our types with API server/registry - **Morgan**
+    - Code-gen all appropriate files - **Jeff**
         - deepcopy
         - golang CLI
         - ...
