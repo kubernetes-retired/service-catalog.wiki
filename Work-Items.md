@@ -1,5 +1,9 @@
 (Some of these might already be done - if so add a **Done** to that line)
 
+I'd like this list to serve several purposes:
+- outline the flow of how the Service Catalog works. Both end-user experience and internal flows
+- be the outline for our documentation. Meaning, each of these bullets should result in a set of docs explaining to people how to do it themselves, how it works, how to use it,...  ie. put what we learned into docs for others.
+
 - Ability to CRUD (via kubectl) Brokers, ServiceClasses, Instances and Bindings
     - Register our types with API server/registry - **Morgan**
     - Code-gen all appropriate files - **Jeff**
@@ -22,3 +26,4 @@
     - Admission Controller to modify incoming Pod.Create() requests per relevant SIPs
 - CI
     - Run in a K8s cluster to verify end-to-end testing
+- API Federation
