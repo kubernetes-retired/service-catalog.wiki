@@ -4,6 +4,7 @@ I'd like this list to serve several purposes:
 - outline the flow of how the Service Catalog works. Both end-user experience and internal flows
 - be the outline for our documentation. Meaning, each of these bullets should result in a set of docs explaining to people how to do it themselves, how it works, how to use it,...  ie. put what we learned into docs for others.
 
+# Work Items:
 - Ability to CRUD (via kubectl) Brokers, ServiceClasses, Instances and Bindings
     - Register our types with API server/registry - **Morgan**
     - Code-gen all appropriate files - **Jeff**
