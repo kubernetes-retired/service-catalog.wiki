@@ -11,8 +11,7 @@ These are alpha quality releases.
 - Pod presets integrated
 - Proposal for general public data type cleanup
 - Documented standards for code coverage, code documentation, and user-level documentation
-- User documentation for officially supported & tested Kubernetes versions and deployments (e.g. GKE, Minikube, etc...)
-- Documentation for how people get various levels of access to our repository
+- Documentation for how people get various levels of access to our repository ([#634](https://github.com/kubernetes-incubator/service-catalog/issues/634))
 
 ## 0.0.2
 
@@ -68,8 +67,8 @@ These are stable-quality releases.
 - Porcelain CLI migrated to `kubectl` plugins
 - Official decision on supported OSB API version
     - Additional versions may be supported in minor release versions of the 1.x.y family
-- All code coverage and documentationstandards (decided in 0.0.3) are met
-- All Kubernetes versions and deployments (decided in 0.0.3) are tested and working
+- All code coverage and documentation standards (decided in 0.0.3) are met
+- Officially supported Kubernetes versions and deployments are tested and working ([#635](https://github.com/kubernetes-incubator/service-catalog/issues/635))
 - RBAC for all resources (we get this "for free" by running behind the aggregator)
 - RBAC for individual service class visibility
    - e.g. service account `A` is able to see `ServiceClass` `1`, service account `B` cannot see `ServiceClass` `1`
