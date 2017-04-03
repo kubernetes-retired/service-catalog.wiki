@@ -1,5 +1,9 @@
 This is the official roadmap for the Kubernetes Service Catalog project. This roadmap is currently a work in progress, and subject to change without notice.
 
+# 1.1.0
+
+- Cross-namespace binding support
+
 # 1.0.0
 
 - Codebase rebased on Kubernetes 1.7
