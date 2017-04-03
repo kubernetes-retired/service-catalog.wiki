@@ -28,7 +28,7 @@ Basic functionality and data model:
 
 # 0.1.x Releases
 
-These are beta-quality releases.
+These are beta-quality releases. `0.1.0` will likely be split into multiple additional releases.
 
 ## 0.1.0
 
