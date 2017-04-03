@@ -9,7 +9,7 @@ These are alpha quality releases.
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/6)
 
 - Pod presets integrated ([#637](https://github.com/kubernetes-incubator/service-catalog/issues/637))
-- Proposal for general public data type cleanup
+- Proposal for general public data type cleanup ([#638](https://github.com/kubernetes-incubator/service-catalog/issues/638))
 - Documented standards for code coverage, code documentation, and user-level documentation ([#636](https://github.com/kubernetes-incubator/service-catalog/issues/636))
 - Documentation for how people get various levels of access to our repository ([#634](https://github.com/kubernetes-incubator/service-catalog/issues/634))
 
