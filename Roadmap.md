@@ -10,7 +10,7 @@ These are alpha quality releases.
 
 - Pod presets integrated
 - Proposal for general public data type cleanup
-- Documented standards for code coverage, code documentation, and user-level documentation
+- Documented standards for code coverage, code documentation, and user-level documentation ([#636](https://github.com/kubernetes-incubator/service-catalog/issues/636))
 - Documentation for how people get various levels of access to our repository ([#634](https://github.com/kubernetes-incubator/service-catalog/issues/634))
 
 ## 0.0.2
