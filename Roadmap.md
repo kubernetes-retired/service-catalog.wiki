@@ -1,5 +1,3 @@
-# Roadmap
-
 This is the official roadmap for the Kubernetes Service Catalog project. This roadmap is currently a work in progress, and subject to change without notice.
 
 # 1.0.0
