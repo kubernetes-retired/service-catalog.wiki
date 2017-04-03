@@ -19,7 +19,7 @@ These are alpha quality releases.
 
 - Rebased on Kubernetes 1.6 ([#413](https://github.com/kubernetes-incubator/service-catalog/issues/413))
 - Vendor directory checked in ([#620](https://github.com/kubernetes-incubator/service-catalog/issues/620))
-- Improved test coverage
+- Improved test coverage ([#521](https://github.com/kubernetes-incubator/service-catalog/issues/521), [#578](https://github.com/kubernetes-incubator/service-catalog/issues/578))
 - Bug fixes from KubeCon demos ([#629](https://github.com/kubernetes-incubator/service-catalog/issues/629))
 
 ## 0.0.1 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.1))
