@@ -1,10 +1,47 @@
 This is the official roadmap for the Kubernetes Service Catalog project. This roadmap is currently a work in progress, and subject to change without notice.
 
-# 1.1.0
+# 0.0.x Releases
+
+## 0.0.3
+
+- Pod presets integrated
+- Proposal for general public data type cleanup
+- Documented standards for code coverage, code documentation, and user-level documentation
+- User documentation for officially supported & tested Kubernetes versions and deployments (e.g. GKE, Minikube, etc...)
+
+## 0.0.2
+
+- Rebased on Kubernetes 1.6 (#413)
+- Vendor directory checked in (#620)
+- Improved test coverage
+
+## 0.0.1 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.1))
+
+Basic functionality and data model:
+
+- API Server and Controller with reconciliation loop
+- `Broker`, `ServiceClass`, `Instance`, and `Binding` resources
+- Basic demos and documentation, including a "walk through"
+
+# 0.1.x Releases
+
+## 0.1.0
+
+- Commitment to making data types backward compatible from this release through the entire pre-1.0.0 release
+- Clean up data types according to the proposal written in `0.0.3`
+- `kubectl` enhancements (will be done in [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)
+- Integration with namespace lifecycle and finalizers
+- Enabling additional auth schemes between the controller and external OSB API compatible brokers
+- A "porcelain CLI" that enables higher-level -- and simpler -- interaction with the service-catalog API server
+    - To be later integrated with `kubectl` plugins when they are released
+
+# 1.x Releases
+
+## 1.1.0
 
 - Cross-namespace binding support
 
-# 1.0.0
+## 1.0.0
 
 - Codebase rebased on Kubernetes 1.7
 - Full support for aggregated APIs
@@ -23,34 +60,3 @@ This is the official roadmap for the Kubernetes Service Catalog project. This ro
     - e.g. A user can indicate that they want S3-compatible object storage, without knowledge of the `ServiceClass` entries in the cluster
     - This is similar to `StorageClass` in the persistent volumes system
 
-
-# 0.1.0
-
-- Commitment to making data types backward compatible from this release through the entire pre-1.0.0 release
-- Clean up data types according to the proposal written in `0.0.3`
-- `kubectl` enhancements (will be done in [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)
-- Integration with namespace lifecycle and finalizers
-- Enabling additional auth schemes between the controller and external OSB API compatible brokers
-- A "porcelain CLI" that enables higher-level -- and simpler -- interaction with the service-catalog API server
-    - To be later integrated with `kubectl` plugins when they are released
-
-# 0.0.3
-
-- Pod presets integrated
-- Proposal for general public data type cleanup
-- Documented standards for code coverage, code documentation, and user-level documentation
-- User documentation for officially supported & tested Kubernetes versions and deployments (e.g. GKE, Minikube, etc...)
-
-# 0.0.2
-
-- Rebased on Kubernetes 1.6 (#413)
-- Vendor directory checked in (#620)
-- Improved test coverage
-
-# 0.0.1 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.1))
-
-Basic functionality and data model:
-
-- API Server and Controller with reconciliation loop
-- `Broker`, `ServiceClass`, `Instance`, and `Binding` resources
-- Basic demos and documentation, including a "walk through"
