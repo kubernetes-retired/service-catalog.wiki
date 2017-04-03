@@ -1,3 +1,5 @@
+__Note: this page is deprecated and no longer applicable. See the [roadmap](https://github.com/kubernetes-incubator/service-catalog/wiki/Roadmap) for an updated version__
+
 (Some of these might already be done - if so add a **Done** to that line)
 
 I'd like this list to serve several purposes:
