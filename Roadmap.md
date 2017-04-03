@@ -2,6 +2,8 @@ This is the official roadmap for the Kubernetes Service Catalog project. This ro
 
 # 0.0.x Releases
 
+These are alpha quality releases.
+
 ## 0.0.3
 
 - Pod presets integrated
@@ -26,6 +28,8 @@ Basic functionality and data model:
 
 # 0.1.x Releases
 
+These are beta-quality releases.
+
 ## 0.1.0
 
 - Commitment to making data types backward compatible from this release through the entire pre-1.0.0 release
@@ -37,6 +41,8 @@ Basic functionality and data model:
     - To be later integrated with `kubectl` plugins when they are released
 
 # 1.x Releases
+
+These are stable-quality releases.
 
 ## 1.1.0
 
