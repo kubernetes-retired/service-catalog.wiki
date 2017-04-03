@@ -4,14 +4,15 @@ This is the official roadmap for the Kubernetes Service Catalog project. This ro
 
 These are alpha quality releases.
 
-## 0.0.3
+## 0.0.1 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.1))
 
-[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/6)
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/4)
 
-- Pod presets integrated ([#637](https://github.com/kubernetes-incubator/service-catalog/issues/637))
-- Proposal for general public data type cleanup ([#638](https://github.com/kubernetes-incubator/service-catalog/issues/638))
-- Documented standards for code coverage, code documentation, and user-level documentation ([#636](https://github.com/kubernetes-incubator/service-catalog/issues/636))
-- Documentation for how people get various levels of access to our repository ([#634](https://github.com/kubernetes-incubator/service-catalog/issues/634))
+Basic functionality and data model:
+
+- API Server and Controller with reconciliation loop
+- `Broker`, `ServiceClass`, `Instance`, and `Binding` resources
+- Basic demos and documentation, including a "walk through"
 
 ## 0.0.2
 
@@ -22,15 +23,14 @@ These are alpha quality releases.
 - Improved test coverage ([#521](https://github.com/kubernetes-incubator/service-catalog/issues/521), [#578](https://github.com/kubernetes-incubator/service-catalog/issues/578))
 - Bug fixes from KubeCon demos ([#629](https://github.com/kubernetes-incubator/service-catalog/issues/629))
 
-## 0.0.1 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.1))
+## 0.0.3
 
-[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/4)
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/6)
 
-Basic functionality and data model:
-
-- API Server and Controller with reconciliation loop
-- `Broker`, `ServiceClass`, `Instance`, and `Binding` resources
-- Basic demos and documentation, including a "walk through"
+- Pod presets integrated ([#637](https://github.com/kubernetes-incubator/service-catalog/issues/637))
+- Proposal for general public data type cleanup ([#638](https://github.com/kubernetes-incubator/service-catalog/issues/638))
+- Documented standards for code coverage, code documentation, and user-level documentation ([#636](https://github.com/kubernetes-incubator/service-catalog/issues/636))
+- Documentation for how people get various levels of access to our repository ([#634](https://github.com/kubernetes-incubator/service-catalog/issues/634))
 
 # 0.1.x Releases
 
@@ -51,12 +51,6 @@ These are beta-quality releases. `0.1.0` will likely be split into multiple addi
 # 1.x Releases
 
 These are stable-quality releases.
-
-## 1.1.0
-
-[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/9)
-
-- Cross-namespace binding support
 
 ## 1.0.0
 
@@ -79,3 +73,8 @@ These are stable-quality releases.
     - e.g. A user can indicate that they want S3-compatible object storage, without knowledge of the `ServiceClass` entries in the cluster
     - This is similar to `StorageClass` in the persistent volumes system
 
+## 1.1.0
+
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/9)
+
+- Cross-namespace binding support
