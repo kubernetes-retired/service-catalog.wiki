@@ -12,6 +12,7 @@ These are alpha quality releases.
 - Proposal for general public data type cleanup
 - Documented standards for code coverage, code documentation, and user-level documentation
 - User documentation for officially supported & tested Kubernetes versions and deployments (e.g. GKE, Minikube, etc...)
+- Documentation for how people get various levels of access to our repository
 
 ## 0.0.2
 
