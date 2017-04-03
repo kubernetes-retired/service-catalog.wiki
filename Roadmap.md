@@ -6,6 +6,8 @@ These are alpha quality releases.
 
 ## 0.0.3
 
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/6)
+
 - Pod presets integrated
 - Proposal for general public data type cleanup
 - Documented standards for code coverage, code documentation, and user-level documentation
@@ -13,12 +15,16 @@ These are alpha quality releases.
 
 ## 0.0.2
 
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/5)
+
 - Rebased on Kubernetes 1.6 ([#413](https://github.com/kubernetes-incubator/service-catalog/issues/413))
 - Vendor directory checked in ([#620](https://github.com/kubernetes-incubator/service-catalog/issues/620))
 - Improved test coverage
 - Bug fixes from KubeCon demos ([#629](https://github.com/kubernetes-incubator/service-catalog/issues/629))
 
 ## 0.0.1 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.1))
+
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/4)
 
 Basic functionality and data model:
 
@@ -31,6 +37,8 @@ Basic functionality and data model:
 These are beta-quality releases. `0.1.0` will likely be split into multiple additional releases.
 
 ## 0.1.0
+
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/7)
 
 - Commitment to making data types backward compatible from this release through the entire pre-1.0.0 release
 - Clean up data types according to the proposal written in `0.0.3`
@@ -46,9 +54,13 @@ These are stable-quality releases.
 
 ## 1.1.0
 
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/9)
+
 - Cross-namespace binding support
 
 ## 1.0.0
+
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/8)
 
 - Codebase rebased on Kubernetes 1.7
 - Full support for aggregated APIs
