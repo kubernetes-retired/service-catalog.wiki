@@ -11,10 +11,10 @@ This is the official roadmap for the Kubernetes Service Catalog project. This ro
 
 ## 0.0.2
 
-- Rebased on Kubernetes 1.6 (#413)
-- Vendor directory checked in (#620)
+- Rebased on Kubernetes 1.6 ([#413](https://github.com/kubernetes-incubator/service-catalog/issues/413))
+- Vendor directory checked in ([#620](https://github.com/kubernetes-incubator/service-catalog/issues/620))
 - Improved test coverage
-- Bug fixes from KubeCon demos (#629)
+- Bug fixes from KubeCon demos ([#629](https://github.com/kubernetes-incubator/service-catalog/issues/629))
 
 ## 0.0.1 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.1))
 
