@@ -1,4 +1,4 @@
-This is the official roadmap for the Kubernetes Service Catalog project. This roadmap is currently a work in progress, and subject to change without notice.
+This is the official roadmap for the Kubernetes Service Catalog project. This project is currently in alpha, and this roadmap illustrates our plan to get to a stable release. It may change between now and then.
 
 # 0.0.x Releases
 
