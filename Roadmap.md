@@ -14,7 +14,7 @@ Basic functionality and data model:
 - `Broker`, `ServiceClass`, `Instance`, and `Binding` resources
 - Basic demos and documentation, including a "walk through"
 
-## 0.0.2
+## 0.0.2 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/0.0.2))
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/5)
 
