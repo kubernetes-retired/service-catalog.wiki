@@ -30,6 +30,7 @@ Basic functionality and data model:
 
 - Proposal for general public data type cleanup ([#638](https://github.com/kubernetes-incubator/service-catalog/issues/638))
 - More documentation regarding our process and standards
+- More integration test improvements and flake fixes
 
 ## 0.0.4
 
