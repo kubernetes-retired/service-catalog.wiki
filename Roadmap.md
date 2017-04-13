@@ -37,6 +37,7 @@ Basic functionality and data model:
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/10)
 
 - Pod presets integrated ([#637](https://github.com/kubernetes-incubator/service-catalog/issues/637))
+- Full support for asynchronous provision & deprovision
 
 # 0.1.x Releases
 
