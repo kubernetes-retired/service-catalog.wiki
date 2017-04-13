@@ -27,9 +27,15 @@ Basic functionality and data model:
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/6)
 
-- Pod presets integrated ([#637](https://github.com/kubernetes-incubator/service-catalog/issues/637))
+
 - Proposal for general public data type cleanup ([#638](https://github.com/kubernetes-incubator/service-catalog/issues/638))
 - More documentation regarding our process and standards
+
+## 0.0.4
+
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/10)
+
+- Pod presets integrated ([#637](https://github.com/kubernetes-incubator/service-catalog/issues/637))
 
 # 0.1.x Releases
 
