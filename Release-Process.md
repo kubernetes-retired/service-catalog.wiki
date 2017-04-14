@@ -8,5 +8,5 @@ The step-by-step instructions below should be followed to release a new version 
 2. The day of the release:
     1. Close the milestone that will be released
     2. [Create a new GitHub release](https://github.com/kubernetes-incubator/service-catalog/releases/new), using `v$MILESTONE` as the tag name (for example, if the milestone is `0.0.1`, the tag name should be `v0.0.1`) 
-    3. Travis will automatically build and push Docker images to `quay.io` with the newly released Git tag
+    3. [Travis](https://travis-ci.org/kubernetes-incubator/service-catalog) will automatically build and push Docker images to `quay.io` with the newly released Git tag
     4. After the images are in [the quay.io registry](https://quay.io/organization/kubernetes-service-catalog), submit a pull request that updates all documentation (i.e. [the walkthrough](https://github.com/kubernetes-incubator/service-catalog/blob/master/docs/walkthrough.md)) to reference the new image tags
