@@ -32,7 +32,7 @@ Basic functionality and data model:
 - More documentation regarding our process and standards
 - More integration test improvements and flake fixes
 
-## 0.0.4
+## 0.0.4 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.4))
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/10)
 
