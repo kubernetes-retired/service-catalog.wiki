@@ -46,6 +46,8 @@ Basic functionality and data model:
 
 - Full support for asynchronous provision & deprovision
 
+Additional roadmap items for this alpha release are pending.
+
 # 0.1.x Releases
 
 These are beta-quality releases. `0.1.0` will likely be split into multiple additional releases.
