@@ -36,7 +36,14 @@ Basic functionality and data model:
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/10)
 
-- Pod presets integrated ([#637](https://github.com/kubernetes-incubator/service-catalog/issues/637))
+- Better unit tests for TPR storage
+- Making the controller more generally robust to edge cases
+- Adding logic to emit events from the controller
+
+## 0.0.5
+
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/11)
+
 - Full support for asynchronous provision & deprovision
 
 # 0.1.x Releases
