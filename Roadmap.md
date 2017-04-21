@@ -23,7 +23,7 @@ Basic functionality and data model:
 - Improved test coverage ([#521](https://github.com/kubernetes-incubator/service-catalog/issues/521), [#578](https://github.com/kubernetes-incubator/service-catalog/issues/578))
 - Bug fixes from KubeCon demos ([#629](https://github.com/kubernetes-incubator/service-catalog/issues/629))
 
-## 0.0.3
+## 0.0.3 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.3))
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/6)
 
