@@ -48,6 +48,12 @@ Basic functionality and data model:
 
 Additional roadmap items for this alpha release are pending.
 
+## 0.0.6
+
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/12)
+
+Roadmap items for this alpha release are pending.
+
 # 0.1.x Releases
 
 These are beta-quality releases. `0.1.0` will likely be split into multiple additional releases.
