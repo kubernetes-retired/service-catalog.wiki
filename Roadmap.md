@@ -40,13 +40,13 @@ Basic functionality and data model:
 - Making the controller more generally robust to edge cases
 - Adding logic to emit events from the controller
 
-## 0.0.5
+## 0.0.5 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.5))
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/11)
 
 - Full support for asynchronous provision & deprovision
 
-Additional roadmap items for this alpha release are pending.
+We finished several additional features in this release. Please see the [release notes](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.5) for details.
 
 ## 0.0.6
 
