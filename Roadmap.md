@@ -52,7 +52,7 @@ We finished several additional features in this release. Please see the [release
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/12)
 
-Roadmap items for this alpha release are pending.
+We finished several features and fixed bugs in this release. Please see the [release notes](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.6) for details.
 
 # 0.1.x Releases
 
