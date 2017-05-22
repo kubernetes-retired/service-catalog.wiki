@@ -48,11 +48,15 @@ Basic functionality and data model:
 
 We finished several additional features in this release. Please see the [release notes](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.5) for details.
 
-## 0.0.6
+## 0.0.6 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.6))
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/12)
 
 We finished several features and fixed bugs in this release. Please see the [release notes](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.6) for details.
+
+## 0.0.7 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.7))
+
+We finished several features and fixed bugs in this release. Please see the [release notes](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.7) for details.
 
 # 0.1.x Releases
 
