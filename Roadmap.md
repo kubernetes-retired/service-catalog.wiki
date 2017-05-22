@@ -56,7 +56,15 @@ We finished several features and fixed bugs in this release. Please see the [rel
 
 ## 0.0.7 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.7))
 
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/14)
+
 We finished several features and fixed bugs in this release. Please see the [release notes](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.7) for details.
+
+## 0.0.8
+
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/15)
+
+We plan to address some stability issues, fix bugs in the third party resource storage implementation, and stabilize our API and resource types in preparation for our 0.1.0 beta release.
 
 # 0.1.x Releases
 
