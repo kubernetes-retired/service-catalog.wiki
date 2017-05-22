@@ -56,7 +56,7 @@ We finished several features and fixed bugs in this release. Please see the [rel
 
 ## 0.0.7 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.7))
 
-[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/14)
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/13)
 
 We finished several features and fixed bugs in this release. Please see the [release notes](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.7) for details.
 
