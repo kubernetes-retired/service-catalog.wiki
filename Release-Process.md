@@ -14,5 +14,5 @@ The step-by-step instructions below should be followed to release a new version 
 3. [Travis](https://travis-ci.org/kubernetes-incubator/service-catalog) will automatically build and push Docker images to [our quay.io repository](https://quay.io/kubernetes-service-catalog) with the newly released Git tag
 4. After all images are in Quay, submit a single pull request to do all of the following:
     1. Updates all documentation (i.e. [the walkthrough](https://github.com/kubernetes-incubator/service-catalog/blob/master/docs/walkthrough.md)) to reference the newly tagged images
-    2. Updates all Helm chart values to reference the newly tagged images (i.e. the [`values.yaml` in the catalog chart](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/catalog/values.yaml) and [ups-broker chart](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/ups-broker/values.yaml) `values.yaml`)).
+    2. Updates all Helm chart values to reference the newly tagged images (i.e. the [`values.yaml` in the catalog chart](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/catalog/values.yaml) and [ups-broker chart](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/ups-broker/values.yaml)).
     3. After that PR passes CI, you can merge it w/o review
