@@ -1,0 +1,3 @@
+This page contains Kubernetes-specific examples of integrations to service-catalog. Note that OSB API service brokers should not go on this page. They should instead be added to the [list of brokers](https://github.com/openservicebrokerapi/servicebroker/blob/master/gettingStarted.md) on the [OSB API Repo](https://github.com/openservicebrokerapi/servicebroker).
+
+Examples of items to go on this page are Helm charts that customize the service-catalog software for installation on a specific platform, walkthrough videos, or demos that use service-catalog.
