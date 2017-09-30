@@ -9,7 +9,8 @@ The step-by-step instructions below should be followed to release a new version 
 
 # The Day of the Release
 
-1. [Close the milestone](https://github.com/kubernetes-incubator/service-catalog/milestones) that will be released
+1. [Close the milestone](https://github.com/kubernetes-incubator/service-catalog/milestones) that will be released.
+  And create a new milestone for the next release, if appropriate.
 2. [Create a new GitHub release](https://github.com/kubernetes-incubator/service-catalog/releases/new), using `v$MILESTONE` as the tag name (for example, if the milestone is `0.0.1`, the tag name should be `v0.0.1`). In the
 notes for the release you can include a list of key PRs that have been merged. The github query to get the list of commits, which also shows the PRs, looks similar to this:
     https://github.com/kubernetes-incubator/service-catalog/compare/v0.0.15...master
