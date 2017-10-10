@@ -7,7 +7,7 @@ The step-by-step instructions below should be followed to release a new version 
 1. Ensure that all PRs in the milestone are merged, or move them out to the next appropriate open milestone
 2. Ensure that all issues in the milestone are closed or moved, as appropriate. Any open issues not automatically closed by PRs in the milestone should be manually closed with an explanatory comment
 
-# Creating the Release (Proposed new process)
+# Creating the Release
 
 1. [Close the milestone](https://github.com/kubernetes-incubator/service-catalog/milestones) that will be released.
   And create a new milestone for the next release, if appropriate.
