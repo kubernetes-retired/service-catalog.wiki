@@ -14,7 +14,8 @@ The step-by-step instructions below should be followed to release a new version 
 2. Submit a single pull request to do all of the following:
     1. Updates all documentation (i.e. [the walkthrough](https://github.com/kubernetes-incubator/service-catalog/blob/master/docs/walkthrough.md)) to reference the new tagged images you are about to create
     2. Updates all Helm chart values to reference the new tagged images you are about to create (i.e. the [`values.yaml` in the catalog chart](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/catalog/values.yaml) and [ups-broker chart](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/ups-broker/values.yaml)).
-    3. After that PR passes CI, you can merge it w/o review
+    3. Update the chart version in the [Chart.yaml](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/catalog/Chart.yaml)
+    4. After that PR passes CI, you can merge it w/o review
 3. [Create a new GitHub release](https://github.com/kubernetes-incubator/service-catalog/releases/new)
     1. Use `v$MILESTONE` as the tag name (for example, if the milestone is `0.0.1`, the tag name should be `v0.0.1`)
     2. Reference the commit of the PR you just merged (not `master`) as the "Target"
