@@ -6,7 +6,7 @@ A release is a [GitHub Release](https://github.com/kubernetes-incubator/service-
 
 # Schedule
 
-At the time of this writing, we are in the `0.0.x` release family. We call this the _alpha cycle_. During this cycle, we are doing **weekly releases** each Friday afternoon. If you are a core maintainer and need to run a Wednesday release, please see [the document about the release process](https://github.com/kubernetes-incubator/service-catalog/wiki/Release-Process) for instructions.
+At the time of this writing, we are in the `0.1.x` release family. We call this the _beta cycle_. During this cycle, we are doing **weekly releases** each Wednesday afternoon. If you are a core maintainer and need to run a Wednesday release, please see [the document about the release process](https://github.com/kubernetes-incubator/service-catalog/wiki/Release-Process) for instructions.
 
 # Organizing Each Release
 
