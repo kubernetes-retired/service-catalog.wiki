@@ -8,29 +8,31 @@ These are stable-quality releases.
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/8)
 
-- Codebase rebased on Kubernetes 1.7
-- Full support for aggregated APIs
-- Porcelain CLI migrated to `kubectl` plugins
-- Official decision on supported OSB API version
+- Codebase rebased on Kubernetes 1.10 [#1876](https://github.com/kubernetes-incubator/service-catalog/pull/1876)
+- Full support for aggregated APIs ✅  
+- Porcelain CLI migrated to `kubectl` plugins ✅
+- Official decision on supported OSB API version (v2) ✅
     - Additional versions may be supported in minor release versions of the 1.x.y family
-- All code coverage and documentation standards (decided in 0.0.3) are met
-- Officially supported Kubernetes versions and deployments are tested and working ([#635](https://github.com/kubernetes-incubator/service-catalog/issues/635))
-- RBAC for all resources (we get this "for free" by running behind the aggregator)
-- RBAC for individual service class visibility ([#250](https://github.com/kubernetes-incubator/service-catalog/issues/250))
+- All code coverage and documentation standards (decided in 0.0.3) are met ❓ 
+- Officially supported Kubernetes versions and deployments are tested and working ✅ ([#635](https://github.com/kubernetes-incubator/service-catalog/issues/635))
+- RBAC for all resources (we get this "for free" by running behind the aggregator) ✅ 
+- RBAC for individual service class visibility ❓ ([#250](https://github.com/kubernetes-incubator/service-catalog/issues/250))
    - e.g. service account `A` is able to see `ServiceClass` `1`, service account `B` cannot see `ServiceClass` `1`
-- RBAC for which service accounts can provision a given `ServiceClass` plan
-- RBAC for which service accounts can bind to a given `Instance`
-- Sample brokers are written, documented, and otherwise officially "blessed"
-- Trait-based provisioning
-    - e.g. A user can indicate that they want S3-compatible object storage, without knowledge of the `ServiceClass` entries in the cluster
-    - This is similar to `StorageClass` in the persistent volumes system
+- RBAC for which service accounts can provision a given `ServiceClass` plan ❓ 
+- RBAC for which service accounts can bind to a given `Instance` ❓ 
+- Sample brokers are written, documented, and otherwise officially "blessed" ✅
+  - UPS Broker ✅ 
+  - See [github.com/osbkit](https://github.com/osbkit) for a listing of official brokers ✅ 
+
 
 ## 1.1.0
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/9)
 
 - Cross-namespace binding support
-
+- [Default Service Plan Proposal](https://github.com/kubernetes-incubator/service-catalog/pull/1896)
+    - e.g. A user can indicate that they want S3-compatible object storage, without knowledge of the `ServiceClass` entries in the cluster
+    - This is based on `StorageClass` in the persistent volumes system
 ___
 # Shipped Releases
 Below is our original roadmap for releases that have since shipped.
