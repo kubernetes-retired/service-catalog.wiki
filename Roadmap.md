@@ -1,5 +1,15 @@
 This is the official roadmap for the Kubernetes Service Catalog project. This project is currently in alpha, and this roadmap illustrates our plan to get to a stable release. It may change between now and then.
 
+___
+**Key**
+
+✅ Implemented
+
+❓ Unclear if all requirements have been implemented
+
+:warning: May fall out of the milestone
+___
+
 # 1.x Releases
 
 These are stable-quality releases.
@@ -8,18 +18,42 @@ These are stable-quality releases.
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/8)
 
+- v1 resource versions ❗️ NEEDS ISSUE
+- Complete website (svc-cat.io)
+  - Why Service Catalog [#1793](https://github.com/kubernetes-incubator/service-catalog/issues/1793)
+  - Link to existing architecture and concept docs from new site ❗️ NEEDS ISSUE
+  - Document schema/resources [#1825](https://github.com/kubernetes-incubator/service-catalog/issues/1825)
+  - Document adding brokers [#1795](https://github.com/kubernetes-incubator/service-catalog/issues/1795)
+  - Update walkthrough to demonstrate svcat and parameters/secrets for creating resources [#1794](https://github.com/kubernetes-incubator/service-catalog/issues/1794)
+- Asynchronous bindings ❓  [#1209](https://github.com/kubernetes-incubator/service-catalog/issues/1209)
+- Decide on our plans for using CRDs as storage and potentially as a longer term replacement for aggregated API
+  - CRD Backend [#1088](https://github.com/kubernetes-incubator/service-catalog/issues/1088)
+  - CRD replacement for aggregated API [#987](https://github.com/kubernetes-incubator/service-catalog/issues/987)
+- Generic Actions ❗️ NEEDS ISSUE 
+- Generic Broker Actions ❗️ NEEDS ISSUE
+- Human readable class and plan names [#1950](https://github.com/kubernetes-incubator/service-catalog/issues/1950)
+- Namespaced Brokers [#1826](https://github.com/kubernetes-incubator/service-catalog/pull/1826)
 - Codebase rebased on Kubernetes 1.10 [#1876](https://github.com/kubernetes-incubator/service-catalog/pull/1876)
 - Full support for aggregated APIs ✅  
-- Porcelain CLI migrated to `kubectl` plugins ✅
+- Porcelain CLI migrated to `kubectl` plugins ✅ (svcat)
+- svcat
+  - output json/yaml [#1944](https://github.com/kubernetes-incubator/service-catalog/pull/1944)
+  - Show UUIDs in describe but not during get [#1804](https://github.com/kubernetes-incubator/service-catalog/issues/1804)
+  - Rename --kube-context flag to --context [#1821](https://github.com/kubernetes-incubator/service-catalog/issues/1821)
+  - Wait support [#1736](https://github.com/kubernetes-incubator/service-catalog/issues/1736) ❗️ Or did we really want --watch instead? Personally wait is much more useful to me than watch
+  - Create/Delete verbs for broker [#1807](https://github.com/kubernetes-incubator/service-catalog/issues/1807)
+  - Edit support ❗️ NEEDS ISSUE (if we get set, do we care about edit as much for GA?)
+  - Set support ❗️ NEEDS ISSUE
+  - cf marketplace equivalent command ❗️ NEEDS ISSUE
 - Official decision on supported OSB API version (v2) ✅
     - Additional versions may be supported in minor release versions of the 1.x.y family
-- All code coverage and documentation standards (decided in 0.0.3) are met ❓ 
+- All code coverage and documentation standards (decided in 0.0.3) are met :warning:  
 - Officially supported Kubernetes versions and deployments are tested and working ✅ ([#635](https://github.com/kubernetes-incubator/service-catalog/issues/635))
 - RBAC for all resources (we get this "for free" by running behind the aggregator) ✅ 
 - RBAC for individual service class visibility ❓ ([#250](https://github.com/kubernetes-incubator/service-catalog/issues/250))
    - e.g. service account `A` is able to see `ServiceClass` `1`, service account `B` cannot see `ServiceClass` `1`
-- RBAC for which service accounts can provision a given `ServiceClass` plan ❓ 
-- RBAC for which service accounts can bind to a given `Instance` ❓ 
+- RBAC for which service accounts can provision a given `ServiceClass` plan :warning:  
+- RBAC for which service accounts can bind to a given `Instance` :warning: 
 - Sample brokers are written, documented, and otherwise officially "blessed" ✅
   - UPS Broker ✅ 
   - See [github.com/osbkit](https://github.com/osbkit) for a listing of official brokers ✅ 
