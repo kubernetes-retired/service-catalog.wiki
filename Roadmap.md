@@ -1,5 +1,41 @@
 This is the official roadmap for the Kubernetes Service Catalog project. This project is currently in alpha, and this roadmap illustrates our plan to get to a stable release. It may change between now and then.
 
+# 1.x Releases
+
+These are stable-quality releases.
+
+## 1.0.0
+
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/8)
+
+- Codebase rebased on Kubernetes 1.7
+- Full support for aggregated APIs
+- Porcelain CLI migrated to `kubectl` plugins
+- Official decision on supported OSB API version
+    - Additional versions may be supported in minor release versions of the 1.x.y family
+- All code coverage and documentation standards (decided in 0.0.3) are met
+- Officially supported Kubernetes versions and deployments are tested and working ([#635](https://github.com/kubernetes-incubator/service-catalog/issues/635))
+- RBAC for all resources (we get this "for free" by running behind the aggregator)
+- RBAC for individual service class visibility ([#250](https://github.com/kubernetes-incubator/service-catalog/issues/250))
+   - e.g. service account `A` is able to see `ServiceClass` `1`, service account `B` cannot see `ServiceClass` `1`
+- RBAC for which service accounts can provision a given `ServiceClass` plan
+- RBAC for which service accounts can bind to a given `Instance`
+- Sample brokers are written, documented, and otherwise officially "blessed"
+- Trait-based provisioning
+    - e.g. A user can indicate that they want S3-compatible object storage, without knowledge of the `ServiceClass` entries in the cluster
+    - This is similar to `StorageClass` in the persistent volumes system
+
+## 1.1.0
+
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/9)
+
+- Cross-namespace binding support
+
+___
+# Shipped Releases
+Below is our original roadmap for releases that have since shipped.
+___
+
 # 0.0.x Releases
 
 These are alpha quality releases.
@@ -60,7 +96,7 @@ We finished several features and fixed bugs in this release. Please see the [rel
 
 We finished several features and fixed bugs in this release. Please see the [release notes](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.7) for details.
 
-## 0.0.8
+## 0.0.8 ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.0.8))
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/15)
 
@@ -70,7 +106,7 @@ We plan to address some stability issues, fix bugs in the third party resource s
 
 These are beta-quality releases. `0.1.0` will likely be split into multiple additional releases.
 
-## 0.1.0
+## 0.1.0  ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.1.0))
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/7)
 
@@ -81,34 +117,3 @@ These are beta-quality releases. `0.1.0` will likely be split into multiple addi
 - Enabling additional auth schemes between the controller and external OSB API compatible brokers
 - A "porcelain CLI" that enables higher-level -- and simpler -- interaction with the service-catalog API server
     - To be later integrated with `kubectl` plugins when they are released
-
-# 1.x Releases
-
-These are stable-quality releases.
-
-## 1.0.0
-
-[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/8)
-
-- Codebase rebased on Kubernetes 1.7
-- Full support for aggregated APIs
-- Porcelain CLI migrated to `kubectl` plugins
-- Official decision on supported OSB API version
-    - Additional versions may be supported in minor release versions of the 1.x.y family
-- All code coverage and documentation standards (decided in 0.0.3) are met
-- Officially supported Kubernetes versions and deployments are tested and working ([#635](https://github.com/kubernetes-incubator/service-catalog/issues/635))
-- RBAC for all resources (we get this "for free" by running behind the aggregator)
-- RBAC for individual service class visibility ([#250](https://github.com/kubernetes-incubator/service-catalog/issues/250))
-   - e.g. service account `A` is able to see `ServiceClass` `1`, service account `B` cannot see `ServiceClass` `1`
-- RBAC for which service accounts can provision a given `ServiceClass` plan
-- RBAC for which service accounts can bind to a given `Instance`
-- Sample brokers are written, documented, and otherwise officially "blessed"
-- Trait-based provisioning
-    - e.g. A user can indicate that they want S3-compatible object storage, without knowledge of the `ServiceClass` entries in the cluster
-    - This is similar to `StorageClass` in the persistent volumes system
-
-## 1.1.0
-
-[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/9)
-
-- Cross-namespace binding support
