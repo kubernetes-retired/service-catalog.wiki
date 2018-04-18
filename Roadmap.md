@@ -19,7 +19,7 @@ These are stable-quality releases.
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/8)
 
 - v1 resource versions ❗️ NEEDS ISSUE
-- Complete website (svc-cat.io)
+- Complete website ([svc-cat.io](https://svc-cat.io))
   - Why Service Catalog [#1793](https://github.com/kubernetes-incubator/service-catalog/issues/1793)
   - Link to existing architecture and concept docs from new site ❗️ NEEDS ISSUE
   - Document schema/resources [#1825](https://github.com/kubernetes-incubator/service-catalog/issues/1825)
