@@ -25,7 +25,7 @@ These are stable-quality releases.
   - Document schema/resources [#1825](https://github.com/kubernetes-incubator/service-catalog/issues/1825)
   - Document adding brokers [#1795](https://github.com/kubernetes-incubator/service-catalog/issues/1795)
   - Update walkthrough to demonstrate svcat and parameters/secrets for creating resources [#1794](https://github.com/kubernetes-incubator/service-catalog/issues/1794)
-- Asynchronous bindings ❓  [#1209](https://github.com/kubernetes-incubator/service-catalog/issues/1209)
+- Asynchronous bindings ✅ [#1209](https://github.com/kubernetes-incubator/service-catalog/issues/1209)
 - Decide on our plans for using CRDs as storage and potentially as a longer term replacement for aggregated API
   - CRD Backend [#1088](https://github.com/kubernetes-incubator/service-catalog/issues/1088)
   - CRD replacement for aggregated API [#987](https://github.com/kubernetes-incubator/service-catalog/issues/987)
