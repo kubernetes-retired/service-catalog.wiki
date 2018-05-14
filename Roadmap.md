@@ -60,7 +60,8 @@ These are stable-quality releases.
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/9)
 
-- Cross-namespace binding support
+- [Namespaced ServiceBroker, ServiceClass, and ServicePlan resources](https://github.com/kubernetes-incubator/service-catalog/pull/1826)
+- Cross-namespace binding support :warning:
 - [Default Service Plan Proposal](https://github.com/kubernetes-incubator/service-catalog/pull/1896)
     - e.g. A user can indicate that they want S3-compatible object storage, without knowledge of the `ServiceClass` entries in the cluster
     - This is based on `StorageClass` in the persistent volumes system
