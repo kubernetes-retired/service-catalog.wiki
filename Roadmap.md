@@ -25,12 +25,13 @@ These are stable-quality releases.
   - Document schema/resources [#1825](https://github.com/kubernetes-incubator/service-catalog/issues/1825)
   - Document adding brokers [#1795](https://github.com/kubernetes-incubator/service-catalog/issues/1795)
   - Update walkthrough to demonstrate svcat and parameters/secrets for creating resources [#1794](https://github.com/kubernetes-incubator/service-catalog/issues/1794)
+- Resolve the “locking” issue - re: Originating Identity Header
 - Asynchronous bindings ✅ [#1209](https://github.com/kubernetes-incubator/service-catalog/issues/1209)
 - Decide on our plans for using CRDs as storage and potentially as a longer term replacement for aggregated API
   - CRD Backend [#1088](https://github.com/kubernetes-incubator/service-catalog/issues/1088)
-  - CRD replacement for aggregated API [#987](https://github.com/kubernetes-incubator/service-catalog/issues/987)
-- Generic Actions [#2031](https://github.com/kubernetes-incubator/service-catalog/issues/2031)
-- Generic Broker Actions [#2032](https://github.com/kubernetes-incubator/service-catalog/issues/2032)
+  - CRD replacement for aggregated API [#987](https://github.com/kubernetes-incubator/service-catalog
+/issues/987)
+  - Migration plan for v1beta1 data to whatever we end up doing with CRDs
 - Human readable class and plan names [#1950](https://github.com/kubernetes-incubator/service-catalog/issues/1950)
 - Namespaced Brokers [#1826](https://github.com/kubernetes-incubator/service-catalog/pull/1826)
 - Codebase rebased on Kubernetes 1.10 ✅ [#1876](https://github.com/kubernetes-incubator/service-catalog/pull/1876)
@@ -61,6 +62,8 @@ These are stable-quality releases.
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/9)
 
+- Generic Actions [#2031](https://github.com/kubernetes-incubator/service-catalog/issues/2031)
+- Generic Broker Actions [#2032](https://github.com/kubernetes-incubator/service-catalog/issues/2032)
 - [Namespaced ServiceBroker, ServiceClass, and ServicePlan resources](https://github.com/kubernetes-incubator/service-catalog/pull/1826)
 - Cross-namespace binding support :warning:
 - [Default Service Plan Proposal](https://github.com/kubernetes-incubator/service-catalog/pull/1896)
