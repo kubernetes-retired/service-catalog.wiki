@@ -33,7 +33,7 @@ These are stable-quality releases.
 - Generic Broker Actions [#2032](https://github.com/kubernetes-incubator/service-catalog/issues/2032)
 - Human readable class and plan names [#1950](https://github.com/kubernetes-incubator/service-catalog/issues/1950)
 - Namespaced Brokers [#1826](https://github.com/kubernetes-incubator/service-catalog/pull/1826)
-- Codebase rebased on Kubernetes 1.10 [#1876](https://github.com/kubernetes-incubator/service-catalog/pull/1876)
+- Codebase rebased on Kubernetes 1.10 ✅ [#1876](https://github.com/kubernetes-incubator/service-catalog/pull/1876)
 - Full support for aggregated APIs ✅  
 - Porcelain CLI migrated to `kubectl` plugins ✅ (svcat)
 - svcat
