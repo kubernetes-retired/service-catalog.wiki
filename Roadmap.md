@@ -40,7 +40,7 @@ These are stable-quality releases.
   - output json/yaml ✅ [#1944](https://github.com/kubernetes-incubator/service-catalog/pull/1944)
   - Show UUIDs in describe but not during get ✅ [#1804](https://github.com/kubernetes-incubator/service-catalog/issues/1804)
   - Rename --kube-context flag to --context ✅ [#1821](https://github.com/kubernetes-incubator/service-catalog/issues/1821)
-  - Wait support [#1736](https://github.com/kubernetes-incubator/service-catalog/issues/1736) ❗️ Or did we really want --watch instead? Personally wait is much more useful to me than watch
+  - Wait support [#1736](https://github.com/kubernetes-incubator/service-catalog/issues/1736)
   - Create/Delete verbs for broker [#1807](https://github.com/kubernetes-incubator/service-catalog/issues/1807)
   - Set support ❗️ NEEDS ISSUE
   - cf marketplace equivalent command ❗️ NEEDS ISSUE
