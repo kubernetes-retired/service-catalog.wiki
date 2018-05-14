@@ -49,10 +49,9 @@ These are stable-quality releases.
 - All code coverage and documentation standards (decided in 0.0.3) are met :warning:  
 - Officially supported Kubernetes versions and deployments are tested and working ✅ ([#635](https://github.com/kubernetes-incubator/service-catalog/issues/635))
 - RBAC for all resources (we get this "for free" by running behind the aggregator) ✅ 
-- RBAC for individual service class visibility ❓ ([#250](https://github.com/kubernetes-incubator/service-catalog/issues/250))
-   - e.g. service account `A` is able to see `ServiceClass` `1`, service account `B` cannot see `ServiceClass` `1`
-- RBAC for which service accounts can provision a given `ServiceClass` plan :warning:  
-- RBAC for which service accounts can bind to a given `Instance` :warning: 
+- RBAC for which service accounts can provision a given `ServiceClass` plan ✅
+- RBAC for individual service class visibility ✅ ([#250](https://github.com/kubernetes-incubator/service-catalog/issues/250))
+- ~RBAC for which service accounts can bind to a given `Instance`~ :warning: out of scope
 - Sample brokers are written, documented, and otherwise officially "blessed" ✅
   - UPS Broker ✅ 
   - See [github.com/osbkit](https://github.com/osbkit) for a listing of official brokers ✅ 
