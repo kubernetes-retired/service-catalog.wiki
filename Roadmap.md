@@ -18,10 +18,10 @@ These are stable-quality releases.
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/8)
 
-- v1 resource versions ❗️ NEEDS ISSUE
+- v1 resource versions [#2030](https://github.com/kubernetes-incubator/service-catalog/issues/2030)
 - Complete website ([svc-cat.io](https://svc-cat.io))
   - Why Service Catalog [#1793](https://github.com/kubernetes-incubator/service-catalog/issues/1793)
-  - Link to existing architecture and concept docs from new site ❗️ NEEDS ISSUE
+  - Link to existing architecture and concept docs from new site ✅
   - Document schema/resources [#1825](https://github.com/kubernetes-incubator/service-catalog/issues/1825)
   - Document adding brokers [#1795](https://github.com/kubernetes-incubator/service-catalog/issues/1795)
   - Update walkthrough to demonstrate svcat and parameters/secrets for creating resources [#1794](https://github.com/kubernetes-incubator/service-catalog/issues/1794)
@@ -29,8 +29,8 @@ These are stable-quality releases.
 - Decide on our plans for using CRDs as storage and potentially as a longer term replacement for aggregated API
   - CRD Backend [#1088](https://github.com/kubernetes-incubator/service-catalog/issues/1088)
   - CRD replacement for aggregated API [#987](https://github.com/kubernetes-incubator/service-catalog/issues/987)
-- Generic Actions ❗️ NEEDS ISSUE 
-- Generic Broker Actions ❗️ NEEDS ISSUE
+- Generic Actions [#2031](https://github.com/kubernetes-incubator/service-catalog/issues/2031)
+- Generic Broker Actions [#2032](https://github.com/kubernetes-incubator/service-catalog/issues/2032)
 - Human readable class and plan names [#1950](https://github.com/kubernetes-incubator/service-catalog/issues/1950)
 - Namespaced Brokers [#1826](https://github.com/kubernetes-incubator/service-catalog/pull/1826)
 - Codebase rebased on Kubernetes 1.10 [#1876](https://github.com/kubernetes-incubator/service-catalog/pull/1876)
@@ -42,7 +42,6 @@ These are stable-quality releases.
   - Rename --kube-context flag to --context [#1821](https://github.com/kubernetes-incubator/service-catalog/issues/1821)
   - Wait support [#1736](https://github.com/kubernetes-incubator/service-catalog/issues/1736) ❗️ Or did we really want --watch instead? Personally wait is much more useful to me than watch
   - Create/Delete verbs for broker [#1807](https://github.com/kubernetes-incubator/service-catalog/issues/1807)
-  - Edit support ❗️ NEEDS ISSUE (if we get set, do we care about edit as much for GA?)
   - Set support ❗️ NEEDS ISSUE
   - cf marketplace equivalent command ❗️ NEEDS ISSUE
 - Official decision on supported OSB API version (v2) ✅
