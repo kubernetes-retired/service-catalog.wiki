@@ -42,8 +42,7 @@ These are stable-quality releases.
   - Rename --kube-context flag to --context ✅ [#1821](https://github.com/kubernetes-incubator/service-catalog/issues/1821)
   - Wait support [#1736](https://github.com/kubernetes-incubator/service-catalog/issues/1736)
   - Create/Delete verbs for broker [#1807](https://github.com/kubernetes-incubator/service-catalog/issues/1807)
-  - Set support ❗️ NEEDS ISSUE
-  - cf marketplace equivalent command ❗️ NEEDS ISSUE
+  - cf marketplace equivalent command [#2033](https://github.com/kubernetes-incubator/service-catalog/issues/2033)
 - Official decision on supported OSB API version (v2) ✅
     - Additional versions may be supported in minor release versions of the 1.x.y family
 - All code coverage and documentation standards (decided in 0.0.3) are met :warning:  
