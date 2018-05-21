@@ -62,8 +62,7 @@ These are stable-quality releases.
 
 - Generic Actions [#2031](https://github.com/kubernetes-incubator/service-catalog/issues/2031)
 - Generic Broker Actions [#2032](https://github.com/kubernetes-incubator/service-catalog/issues/2032)
-- [Namespaced ServiceBroker, ServiceClass, and ServicePlan resources](https://github.com/kubernetes-incubator/service-catalog/pull/1826)
-- Cross-namespace binding support :warning:
+- Cross-namespace binding support
 - [Default Service Plan Proposal](https://github.com/kubernetes-incubator/service-catalog/pull/1896)
     - e.g. A user can indicate that they want S3-compatible object storage, without knowledge of the `ServiceClass` entries in the cluster
     - This is based on `StorageClass` in the persistent volumes system
