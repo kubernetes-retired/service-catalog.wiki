@@ -29,8 +29,7 @@ These are stable-quality releases.
 - Asynchronous bindings ✅ [#1209](https://github.com/kubernetes-incubator/service-catalog/issues/1209)
 - Decide on our plans for using CRDs as storage and potentially as a longer term replacement for aggregated API
   - CRD Backend [#1088](https://github.com/kubernetes-incubator/service-catalog/issues/1088)
-  - CRD replacement for aggregated API [#987](https://github.com/kubernetes-incubator/service-catalog
-/issues/987)
+  - CRD replacement for aggregated API [#987](https://github.com/kubernetes-incubator/service-catalog/issues/987)
   - Migration plan for v1beta1 data to whatever we end up doing with CRDs
 - Human readable class and plan names [#1950](https://github.com/kubernetes-incubator/service-catalog/issues/1950)
 - Namespaced Brokers [#1826](https://github.com/kubernetes-incubator/service-catalog/pull/1826)
