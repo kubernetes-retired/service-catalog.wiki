@@ -25,3 +25,4 @@ The step-by-step instructions below should be followed to release a new version 
     A similar local command to get the first line message text of those commits is
     ```git log --pretty=format:%s HEAD...v0.1.9 | tail -r```
 3. [Travis](https://travis-ci.org/kubernetes-incubator/service-catalog) will automatically build and push Docker images to [our quay.io repository](https://quay.io/kubernetes-service-catalog) with the newly released Git tag.
+4. Once the images are built contact @viglesiasce on slack as `viglesias` to do a chart build. Eventually, those with correct travis permissions will sign in to .... and click the go button.
