@@ -33,3 +33,29 @@ VERSION=v0.1.20
     Windows: https://download.svcat.sh/cli/${VERSION}/windows/amd64/svcat.exe
     Linux: https://download.svcat.sh/cli/${VERSION}/linux/amd64/svcat
 ```
+
+
+
+```shell
+#!/bin/sh
+# from mhb
+
+# cargo install fastmod
+# cargo install semver-binary
+
+# get the tags
+# get the last tag by approx semver
+# cut off the 'v' at the beginning 
+PREV_VERSION=$(git tag --sort=version:refname | tail -n 1 | cut --characters=2- )
+VERSION=$(semver-binary -p ${PREV_VERSION})
+fastmod --accept-all --dir charts -e md,yaml ${PREV_VERSION} ${VERSION}
+
+# print out the release notes
+echo '# SVCat Binaries'
+echo macOS: https://download.svcat.sh/cli/v${VERSION}/darwin/amd64/svcat
+echo Windows: https://download.svcat.sh/cli/v${VERSION}/windows/amd64/svcat.exe
+echo Linux: https://download.svcat.sh/cli/v${VERSION}/linux/amd64/svcat
+
+echo '# Changes'
+git log --pretty=format:%s HEAD...v${PREV_VERSION} | sed '$ a \' | tac
+```
