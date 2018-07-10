@@ -49,7 +49,7 @@ These are stable-quality releases.
 - RBAC for which service accounts can provision a given `ServiceClass` plan ✅
 - RBAC for individual service class visibility ✅ ([#250](https://github.com/kubernetes-incubator/service-catalog/issues/250))
 - ~RBAC for which service accounts can bind to a given `Instance`~ :warning: out of scope
-- Make UPS real
+- Make UPS real([#2189](https://github.com/kubernetes-incubator/service-catalog/issues/2189))
 - Sample brokers are written, documented, and otherwise officially "blessed" ✅
   - UPS Broker ✅ 
   - See [github.com/osbkit](https://github.com/osbkit) for a listing of official brokers ✅ 
