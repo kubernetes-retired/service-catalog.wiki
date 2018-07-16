@@ -18,6 +18,7 @@ These are stable-quality releases.
 
 [Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/8)
 
+- migrated to PROW [milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/44)
 - v1 resource versions [#2030](https://github.com/kubernetes-incubator/service-catalog/issues/2030)
 - Complete website ([svc-cat.io](https://svc-cat.io))
   - Why Service Catalog [#1793](https://github.com/kubernetes-incubator/service-catalog/issues/1793)
