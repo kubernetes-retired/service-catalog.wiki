@@ -24,14 +24,14 @@ The step-by-step instructions below should be followed to release a new version 
     Just replace "v0.0.15" with the name of the previous release.
     A similar local command to get the first line message text of those commits is
     ```git log --pretty=format:%s HEAD...v0.1.9 | tail -r```
-3. [Travis](https://travis-ci.org/kubernetes-incubator/service-catalog) will automatically build and push Docker images to [our quay.io repository](https://quay.io/kubernetes-service-catalog) with the newly released Git tag.
-4. Add links to binaries the release notes for svcat 
-```
-VERSION=v0.1.20
+    4. Add links to binaries the release notes for svcat 
+    ```
+    VERSION=v0.1.20
     macOS: https://download.svcat.sh/cli/${VERSION}/darwin/amd64/svcat
     Windows: https://download.svcat.sh/cli/${VERSION}/windows/amd64/svcat.exe
     Linux: https://download.svcat.sh/cli/${VERSION}/linux/amd64/svcat
-```
+    ```
+3. [Travis](https://travis-ci.org/kubernetes-incubator/service-catalog) will automatically build and push Docker images to [our quay.io repository](https://quay.io/kubernetes-service-catalog) with the newly released Git tag.
 
 
 
