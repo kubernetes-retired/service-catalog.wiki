@@ -58,3 +58,6 @@ echo Linux: https://download.svcat.sh/cli/v${VERSION}/linux/amd64/svcat
 echo '# Changes'
 git log --pretty=format:%s HEAD...v${PREV_VERSION} | sed '$ a \' | tac
 ```
+ 
+# After Creating the Release
+Email the release notes out to the mailing list
