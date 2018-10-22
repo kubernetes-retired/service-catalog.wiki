@@ -41,8 +41,8 @@ These are stable-quality releases.
   - Show UUIDs in describe but not during get ✅ [#1804](https://github.com/kubernetes-incubator/service-catalog/issues/1804)
   - Rename --kube-context flag to --context ✅ [#1821](https://github.com/kubernetes-incubator/service-catalog/issues/1821)
   - Wait support [#1736](https://github.com/kubernetes-incubator/service-catalog/issues/1736)
-  - Create/Delete verbs for broker [#1807](https://github.com/kubernetes-incubator/service-catalog/issues/1807)
-  - cf marketplace equivalent command [#2033](https://github.com/kubernetes-incubator/service-catalog/issues/2033)
+  - Create/Delete verbs for broker ✅ [#1807](https://github.com/kubernetes-incubator/service-catalog/issues/1807)
+  - cf marketplace equivalent command ✅ [#2033](https://github.com/kubernetes-incubator/service-catalog/issues/2033)
 - Official decision on supported OSB API version (v2) ✅
     - Additional versions may be supported in minor release versions of the 1.x.y family  
 - Officially supported Kubernetes versions and deployments are tested and working ✅ ([#635](https://github.com/kubernetes-incubator/service-catalog/issues/635))
