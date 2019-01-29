@@ -12,7 +12,7 @@ The step-by-step instructions below should be followed to release a new version 
 1. [Close the milestone](https://github.com/kubernetes-incubator/service-catalog/milestones) that will be released.
   And create a new milestone for the next release, if appropriate.
 2. Submit a single pull request to do all of the following:
-    1. Updates all documentation (i.e. chart README for [catalog](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/catalog/README.md) and [ups-broker](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/ups-broker/README.md) to reference the new tagged images you are about to create
+    1. Updates all documentation (i.e. chart README for [catalog](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/catalog/README.md) and [ups-broker](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/ups-broker/README.md) and [test-broker](https://github.com/kubernetes-incubator/service-catalog/tree/master/charts/test-broker) to reference the new tagged images you are about to create
     2. Updates all Helm chart values to reference the new tagged images you are about to create (i.e. the [`values.yaml` in the catalog chart](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/catalog/values.yaml) and [ups-broker chart](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/ups-broker/values.yaml)).
     3. Update the chart version in the [Chart.yaml](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/catalog/Chart.yaml)
     4. After that PR passes CI, you can merge it w/o review
