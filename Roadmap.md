@@ -152,3 +152,12 @@ These are beta-quality releases. `0.1.0` will likely be split into multiple addi
 - Enabling additional auth schemes between the controller and external OSB API compatible brokers
 - A "porcelain CLI" that enables higher-level -- and simpler -- interaction with the service-catalog API server
     - To be later integrated with `kubectl` plugins when they are released
+
+# 0.2.X Releases
+
+These are beta-quality releases.
+
+## 0.2.0 Namespaced Brokers
+[Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/14)
+- Create namespaced equivalents for brokers, classes, plans
+- Make svcat support the new types
