@@ -159,6 +159,7 @@ These are beta-quality releases.
 
 ## 0.2.0 Namespaced Brokers
 [0.2.0 Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/14)
+
 [Namespaced Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/47)
 - Create namespaced equivalents for brokers, classes, plans
 - Make svcat support the new types
