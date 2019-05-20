@@ -157,7 +157,7 @@ These are beta-quality releases. `0.1.0` will likely be split into multiple addi
 
 These are beta-quality releases.
 
-## 0.2.0 Namespaced Brokers
+## 0.2.0 Namespaced Brokers ([Released](https://github.com/kubernetes-incubator/service-catalog/releases/tag/v0.2.0))
 [0.2.0 Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/14)
 
 [Namespaced Milestone](https://github.com/kubernetes-incubator/service-catalog/milestone/47)
