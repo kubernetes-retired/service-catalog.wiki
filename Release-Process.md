@@ -1,40 +1,56 @@
-This document describes how we organize new features, bugfixes, and other additions to our codebase into releases.
+This document is for core maintainers who will release a new version of the service catalog. Releases are listed on the [milestones page](https://github.com/kubernetes-incubator/service-catalog/milestones?direction=asc&sort=due_date&state=open).
 
-# What a Release Is
+The step-by-step instructions below should be followed to release a new version of service-catalog.
 
-A release is a [GitHub Release](https://github.com/kubernetes-incubator/service-catalog/releases), its associated Git tag, and a set of [Docker images on quay.io](https://quay.io/organization/kubernetes-service-catalog) that are all tagged with the Git tag. The images never change, and are intended to be an immutable artifact. Anyone should be able to reference them with confidence that they will never change.
+# Before Creating the Release
 
-# Details
+1. Ensure that all PRs in the milestone are merged, or move them out to the next appropriate open milestone
+2. Ensure that all issues in the milestone are closed or moved, as appropriate. Any open issues not automatically closed by PRs in the milestone should be manually closed with an explanatory comment
 
-Release pipeline is very similar to the pipeline that is triggered for every commit on the master branch, but it sets different versions and creates a Helm chart:
+# Creating the Release
 
-![Service Catalog Release Process](https://raw.githubusercontent.com/kubernetes-sigs/service-catalog/master/docs/images/sc-release-process.svg)
+1. [Close the milestone](https://github.com/kubernetes-incubator/service-catalog/milestones) that will be released.
+  And create a new milestone for the next release, if appropriate.
+2. Submit a single pull request to do all of the following:
+    1. Updates all documentation (i.e. chart README for [catalog](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/catalog/README.md) and [ups-broker](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/ups-broker/README.md) and [test-broker](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/test-broker/README.md) to reference the new tagged images you are about to create
+    2. Updates all Helm chart values to reference the new tagged images you are about to create (i.e. the [`values.yaml` in the catalog chart](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/catalog/values.yaml) and [ups-broker chart](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/ups-broker/values.yaml)) and [test-broker](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/test-broker/values.yaml).
+    3. Update the chart version in the [Chart.yaml](https://github.com/kubernetes-incubator/service-catalog/blob/master/charts/catalog/Chart.yaml)
+    4. After that PR passes CI, you can merge it w/o review
+3. [Create a new GitHub release](https://github.com/kubernetes-incubator/service-catalog/releases/new)
+    1. Use `v$MILESTONE` as the tag name (for example, if the milestone is `0.0.1`, the tag name should be `v0.0.1`)
+    2. Reference the commit of the PR you just merged (not `master`) as the "Target"
+    3. In the notes for the release you can include a list of key PRs that have been merged. The github query to get the list of commits, which also shows the PRs, looks similar to this:
+    https://github.com/kubernetes-incubator/service-catalog/compare/v0.0.15...master
+    Just replace "v0.0.15" with the name of the previous release.
+    A similar local command to get the first line message text of those commits is
+    ```git log --pretty=format:%s HEAD...v0.1.9 | tail -r```
+    4. Add links to binaries the release notes for svcat 
+    ```
+    VERSION=v0.1.20
+    macOS: https://download.svcat.sh/cli/${VERSION}/darwin/amd64/svcat
+    Windows: https://download.svcat.sh/cli/${VERSION}/windows/amd64/svcat.exe
+    Linux: https://download.svcat.sh/cli/${VERSION}/linux/amd64/svcat
+    ```
+3. [Travis](https://travis-ci.org/kubernetes-incubator/service-catalog) will automatically build and push Docker images to [our quay.io repository](https://quay.io/kubernetes-service-catalog) with the newly released Git tag.
+```shell
+#!/bin/sh
+# from mhb
+# cargo install fastmod
+# cargo install semver-binary
+# get the tags
+# get the last tag by approx semver
+# cut off the 'v' at the beginning 
+PREV_VERSION=$(git tag --sort=version:refname | tail -n 1 | cut --characters=2- )
+VERSION=$(semver-binary -p ${PREV_VERSION})
+fastmod --accept-all --dir charts -e md,yaml ${PREV_VERSION} ${VERSION}
+# print out the release notes
+echo '# SVCat Binaries'
+echo macOS: https://download.svcat.sh/cli/v${VERSION}/darwin/amd64/svcat
+echo Windows: https://download.svcat.sh/cli/v${VERSION}/windows/amd64/svcat.exe
+echo Linux: https://download.svcat.sh/cli/v${VERSION}/linux/amd64/svcat
+echo '# Changes'
+git log --pretty=format:%s HEAD...v${PREV_VERSION} | sed '$ a \' | tac
+```
 
-We support two major versions of Service Catalog:
-- v0.2 - deprecated, API-server-based
-- v0.3 - the current master branch, CRDs-based
-
-During the release process three types of artifacts are created:
-- docker images
-- svcat binaries
-- Helm charts
-
-They are created for the following platforms: amd64, arm, arm64, ppc64le, s390x
-
-All artifacts from the v0.2 branch that are created after the `v0.3` version, are followed with the `-v0.2` suffix. It means that we can easily create bug-fix releases for the deprecated version without interfering with the current releases.
-
-# Schedule
-
-At the time of this writing, we are in the `0.3.x` release family. If you are a core maintainer and need to run a release, please see [the document about the release process](https://github.com/kubernetes-incubator/service-catalog/wiki/Release-Process) for instructions. We do not currently create a branch, and thus do not update a release after it is created.
-
-# Organizing Each Release
-
-Pull requests and issues are scheduled for a release by being tagged with a [milestone](https://github.com/kubernetes-incubator/service-catalog/milestones) that corresponds to that release. These milestones correspond to the entries on [our roadmap](https://github.com/kubernetes-incubator/service-catalog/wiki/Roadmap). Core maintainers are responsible for updating the roadmap and organizing pull requests and issues into the appropriate milestones.
-
-# Release Organizer
-
-@MHBauer will run the release each week, or delegate if unavailable.
-
-The person running the release is the release organizer. They should try to ensure that there are no pending pull requests that could or ought to get merged before the release is cut. If there is a merge between creating the release PR and the release PR build finishing, it should be re-run to ensure a green build at the end.
-
-The helm chart will be automatically updated by a process under control of the chart repo.
+# After Creating the Release
+Email the release notes out to the mailing list
